@@ -1,0 +1,231 @@
+[
+  {
+    "id": 1,
+    "category": "burger",
+    "title": "🍔 Бургер Classic",
+    "price": "185 грн",
+    "ingredients": "булочка для бургера, яловича котлета 100%, сир, салат, помідор, соус",
+    "image": "Food/burger-clasic.jpg",
+    "instructions": "Булочку підсмажити. Котлету обсмажити 3–5 хв з кожного боку. Додати сир на гарячу котлету. Зібрати бургер з салатом, помідором і соусом."
+  },
+  {
+    "id": 2,
+    "category": "burger",
+    "title": "🍔 Чізбургер",
+    "price": "170 грн",
+    "ingredients": "булочка, яловича котлета, сир чедер, кетчуп, гірчиця",
+    "image": "Food/cheessburger.jpg",
+    "instructions": "Посмажити котлету. Додати сир чедер щоб розплавився. Зібрати з соусами в булці."
+  },
+  {
+    "id": 3,
+    "category": "burger",
+    "title": "🍔 Бургер BBQ",
+    "price": "220 грн",
+    "ingredients": "яловичина, бекон, сир, BBQ соус, огірок",
+    "image": "Food/bbq-burger.jpg",
+    "instructions": "Обсмажити м’ясо і бекон. Додати BBQ соус і огірок. Зібрати бургер."
+  },
+  {
+    "id": 4,
+    "category": "burger",
+    "title": "🍔 Double Burger",
+    "price": "260 грн",
+    "ingredients": "2 котлети, сир, салат, соус",
+    "image": "Food/doubleBurger.jpg",
+    "instructions": "Посмажити дві котлети. Зібрати з сиром і соусом."
+  },
+  {
+    "id": 5,
+    "category": "burger",
+    "title": "🍔 Bacon Deluxe",
+    "price": "275 грн",
+    "ingredients": "яловичина, бекон, сир, салат, помідор",
+    "image": "Food/baconDeluxe.jpg",
+    "instructions": "Посмажити м’ясо і бекон. Зібрати з овочами."
+  },
+
+  {
+    "id": 6,
+    "category": "hotdog",
+    "title": "🌭 Хот-дог Classic",
+    "price": "120 грн",
+    "ingredients": "сосиска, булочка, кетчуп, гірчиця",
+    "image": "Food/hot-dogCLasick.jpg",
+    "instructions": "Підігріти сосиску. Покласти в булку. Додати соуси."
+  },
+  {
+    "id": 7,
+    "category": "hotdog",
+    "title": "🌭 Французький хот-дог",
+    "price": "135 грн",
+    "ingredients": "сосиска, багет, сирний соус",
+    "image": "Food/french-dog.jpg",
+    "instructions": "Обсмажити сосиску. Покласти в багет і додати соус."
+  },
+  {
+    "id": 8,
+    "category": "hotdog",
+    "title": "🌭 Хот-дог BBQ",
+    "price": "165 грн",
+    "ingredients": "сосиска, бекон, BBQ соус",
+    "image": "Food/bbq-dog.jpg",
+    "instructions": "Обсмажити сосиску і бекон. Додати соус."
+  },
+  {
+    "id": 9,
+    "category": "hotdog",
+    "title": "🌭 Сирний хот-дог",
+    "price": "170 грн",
+    "ingredients": "сосиска, сир, соус",
+    "image": "Food/cheess-dog.jpg",
+    "instructions": "Додати сир і соус до сосиски."
+  },
+  {
+    "id": 10,
+    "category": "hotdog",
+    "title": "🌭 Гострий хот-дог",
+    "price": "175 грн",
+    "ingredients": "сосиска, халапеньйо, гострий соус",
+    "image": "Food/hot-dog.jpg",
+    "instructions": "Додати гострий соус і перець."
+  },
+
+  {
+    "id": 11,
+    "category": "shawarma",
+    "title": "🌯 Шаурма Chicken",
+    "price": "165 грн",
+    "ingredients": "лаваш, курка, капуста, помідор, огірок, соус",
+    "image": "Food/Chicken-shaurma.jpg",
+    "instructions": "Обсмажити курку. Додати овочі і загорнути."
+  },
+  {
+    "id": 12,
+    "category": "shawarma",
+    "title": "🌯 Шаурма сирна",
+    "price": "195 грн",
+    "ingredients": "лаваш, курка, сир чедер, овочі",
+    "image": "Food/cheess-shaurma.jpg",
+    "instructions": "Додати сир і курку в лаваш."
+  },
+  {
+    "id": 13,
+    "category": "shawarma",
+    "title": "🌯 Шаурма BBQ",
+    "price": "225 грн",
+    "ingredients": "лаваш, м’ясо, бекон, BBQ соус",
+    "image": "Food/bbq-shaurma.jpg",
+    "instructions": "Обсмажити м’ясо і додати соус."
+  },
+  {
+    "id": 14,
+    "category": "shawarma",
+    "title": "🌯 Шаурма гостра",
+    "price": "205 грн",
+    "ingredients": "лаваш, курка, халапеньйо, соус",
+    "image": "Food/hot-shaurma.jpg",
+    "instructions": "Додати гострі інгредієнти."
+  },
+  {
+    "id": 15,
+    "category": "shawarma",
+    "title": "🌯 Міні шаурма",
+    "price": "125 грн",
+    "ingredients": "лаваш, курка, овочі",
+    "image": "Food/smallShaurma.jpg",
+    "instructions": "Маленька шаурма з куркою."
+  },
+
+  {
+    "id": 16,
+    "category": "fries",
+    "title": "🍟 Картопля фрі мала",
+    "price": "85 грн",
+    "ingredients": "картопля, сіль",
+    "image": "Food/small-potato.jpg",
+    "instructions": "Посмажити у фритюрі до золотистого кольору."
+  },
+  {
+    "id": 17,
+    "category": "fries",
+    "title": "🍟 Картопля фрі велика",
+    "price": "120 грн",
+    "ingredients": "картопля, спеції",
+    "image": "Food/big-fries.jpg",
+    "instructions": "Смажити у фритюрі 4–6 хв."
+  },
+  {
+    "id": 18,
+    "category": "fries",
+    "title": "🥔 Картопля по-селянськи",
+    "price": "110 грн",
+    "ingredients": "картопля дольками, спеції",
+    "image": "Food/village-potato.jpg",
+    "instructions": "Запекти 30–40 хв у духовці."
+  },
+  {
+    "id": 19,
+    "category": "fries",
+    "title": "🧀 Картопля фрі з сиром",
+    "price": "145 грн",
+    "ingredients": "картопля, сирний соус",
+    "image": "Food/cheess-fries.jpg",
+    "instructions": "Додати сирний соус до фрі."
+  },
+  {
+    "id": 20,
+    "category": "fries",
+    "title": "🥓 Картопля з беконом",
+    "price": "165 грн",
+    "ingredients": "картопля, бекон",
+    "image": "Food/bacon-fries.jpg",
+    "instructions": "Додати обсмажений бекон."
+  },
+
+  {
+    "id": 21,
+    "category": "pizza",
+    "title": "🍕 Маргарита",
+    "price": "210 грн",
+    "ingredients": "тісто, томатний соус, моцарела, базилік",
+    "image": "Food/margo.jpg",
+    "instructions": "Випікати 10–12 хв при 200°C."
+  },
+  {
+    "id": 22,
+    "category": "pizza",
+    "title": "🍕 Гавайська",
+    "price": "255 грн",
+    "ingredients": "тісто, курка, ананас, сир",
+    "image": "Food/gavaiska.jpg",
+    "instructions": "Випікати 12 хв при 200°C."
+  },
+  {
+    "id": 23,
+    "category": "pizza",
+    "title": "🍕 Карбонара",
+    "price": "275 грн",
+    "ingredients": "тісто, бекон, вершковий соус",
+    "image": "Food/carbonara.jpg",
+    "instructions": "Випікати 12 хв до готовності."
+  },
+  {
+    "id": 24,
+    "category": "pizza",
+    "title": "🍕 Салямі",
+    "price": "250 грн",
+    "ingredients": "тісто, салямі, сир",
+    "image": "Food/salami.jpg",
+    "instructions": "Випікати 12 хв при 200°C."
+  },
+  {
+    "id": 25,
+    "category": "pizza",
+    "title": "🍕 Фермерська",
+    "price": "270 грн",
+    "ingredients": "тісто, шинка, гриби, кукурудза",
+    "image": "Food/ferma.jpg",
+    "instructions": "Випікати 12–15 хв до золотистої скоринки."
+  }
+]
